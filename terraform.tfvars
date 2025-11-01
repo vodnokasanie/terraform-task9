@@ -1,0 +1,5 @@
+aws_region          = "us-east-1"
+project_id          = "cmtr-ghjc0xhd"
+vpc_name            = "cmtr-ghjc0xhd-vpc"
+public_subnet_name  = "cmtr-ghjc0xhd-public-subnet-1"
+security_group_name = "cmtr-ghjc0xhd-sg"
