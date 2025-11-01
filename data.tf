@@ -36,7 +36,7 @@ data "aws_ami" "amazon_linux" {
 
   filter {
     name   = "name"
-    values = ["amazon-linux-2023-*-x86_64-kernel-*-hvm"]
+    values = ["amazon-linux-2023-*"]
   }
 
   filter {
